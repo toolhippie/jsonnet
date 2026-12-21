@@ -2,7 +2,7 @@ FROM ghcr.io/dockhippie/alpine:3.25@sha256:e466a0b41f71fa1c8007a84cf8192dff1f138
 ENTRYPOINT [""]
 
 # renovate: datasource=github-releases depName=jsonnet-bundler/jsonnet-bundler
-ENV JSONNET_BUNDLER_VERSION=0.6.0
+ENV JSONNET_BUNDLER_VERSION=0.6.1
 
 ARG TARGETARCH
 
